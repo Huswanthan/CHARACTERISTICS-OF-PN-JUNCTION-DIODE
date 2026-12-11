@@ -1,4 +1,4 @@
-[# CHARACTERISTICS-OF-PN-JUNCTION-DIODE
+# CHARACTERISTICS-OF-PN-JUNCTION-DIODE
 AIM:
 Study of semiconductor diode characteristics under forward and reverse bias
 condition.
@@ -57,4 +57,3 @@ Note the corresponding current reading in Ammeter.
 ### Result:
 Study of semiconductor diode characteristics under forward and reverse bias sucessfully.
 
-](https://github.com/Huswanthan/Load-test-on-D.C-Shunt-Generator.git)
